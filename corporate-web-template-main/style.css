@@ -1,0 +1,629 @@
+
+body{
+  background-color:#f8f9fa
+}
+
+.foto{
+  width: 170px;
+  height: 190px;
+}
+
+.kutu{
+  width: 500px;
+  height: 400px;
+}
+/* Linklerin üzerine gelince mor parlaması */
+.hover-link:hover {
+    color: #a855f7 !important; /* Logondaki mor tonuna yakın */
+    padding-left: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Sosyal medya butonlarının hover hali */
+.social-icons .btn:hover {
+    background-color: #a855f7;
+    border-color: #a855f7;
+    color: white;
+}
+
+/* Alt çizgi rengi */
+.border-primary {
+    border-color: #a855f7 !important;
+}
+
+
+
+/* WEBS NAVBAR */
+
+.navbar-brand {
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+.navbar-logo-dot {
+    color: #a855f7;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: #e5e0eb;
+    transition: color 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .active > .nav-link {
+    color: #c084fc;
+}
+
+
+
+/* ABOUT HERO */
+
+.about-hero {
+    background: linear-gradient(120deg, #211b2b, #39264e);
+    color: white;
+    padding: 130px 0 100px;
+    margin-top: 56px;
+}
+
+.about-label {
+    color: #c084fc;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.about-hero h1 {
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 20px 0;
+}
+
+.about-hero p {
+    color: #ded6e8;
+    max-width: 600px;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+
+/* OUR STORY */
+
+.about-story {
+    padding-top: 85px;
+    padding-bottom: 85px;
+}
+
+.about-story h2 {
+    color: #292333;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 15px 0 22px;
+}
+
+.about-story p {
+    color: #68616f;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.story-visual {
+    min-height: 340px;
+    border-radius: 14px;
+    padding: 35px;
+    background: linear-gradient(135deg, #a855f7, #6b21a8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.story-visual-content {
+    color: white;
+    text-align: center;
+}
+
+.story-visual-content span {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.story-visual-content h3 {
+    font-size: 25px;
+    font-weight: 700;
+    margin: 20px 0 10px;
+}
+
+.story-visual-content p {
+    color: #f3e8ff;
+}
+
+
+/* OUR VALUES */
+
+.about-values {
+    background-color: #faf8ff;
+    padding: 80px 0;
+}
+
+.about-values h2 {
+    color: #292333;
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.about-values .text-center > p {
+    color: #777;
+    margin-top: 12px;
+}
+
+.value-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.10);
+}
+
+.value-card i {
+    color: #a855f7;
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+.value-card h4 {
+    color: #292333;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.value-card p {
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .about-hero {
+        padding: 110px 0 75px;
+    }
+
+    .about-hero h1 {
+        font-size: 34px;
+    }
+
+    .about-story {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .about-story h2,
+    .about-values h2 {
+        font-size: 27px;
+    }
+
+    .story-visual {
+        min-height: 270px;
+    }
+}
+
+@media (max-width: 576px) {
+    .about-hero h1 {
+        font-size: 28px;
+    }
+
+    .about-hero p {
+        font-size: 15px;
+    }
+}
+
+
+
+
+/* TEAM SECTION */
+
+.team-section {
+    padding: 85px 0;
+    background-color: #ffffff;
+}
+
+.team-section h2 {
+    color: #292333;
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.team-section .text-center > p {
+    color: #777;
+    margin-top: 12px;
+}
+
+.team-card {
+    height: 100%;
+    background-color: #faf8ff;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform .3s ease, box-shadow .3s ease;
+    border: 1px solid #eee8f5;
+}
+
+.team-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(33, 27, 43, .12);
+}
+
+.team-avatar {
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.team-avatar i {
+    font-size: 65px;
+    color: white;
+}
+
+.team-avatar-one {
+    background: linear-gradient(135deg, #6b21a8, #a855f7);
+}
+
+.team-avatar-two {
+    background: linear-gradient(135deg, #39264e, #8b5cf6);
+}
+
+.team-avatar-three {
+    background: linear-gradient(135deg, #7e22ce, #c084fc);
+}
+
+.team-card-body {
+    padding: 25px 20px;
+}
+
+.team-card-body h4 {
+    color: #292333;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.team-card-body > span {
+    color: #a855f7;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .7px;
+}
+
+.team-card-body p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 18px 0;
+}
+
+.team-socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #eee5f8;
+    color: #8b35cf;
+    margin: 0 4px;
+    transition: all .3s ease;
+}
+
+.team-socials a:hover {
+    background-color: #a855f7;
+    color: white;
+    text-decoration: none;
+}
+
+@media (max-width: 576px) {
+    .team-section {
+        padding: 60px 0;
+    }
+
+    .team-section h2 {
+        font-size: 27px;
+    }
+}
+
+
+
+/* ABOUT CALL TO ACTION */
+.about-cta {
+    background: linear-gradient(120deg, #211b2b, #39264e);
+    color: white;
+    padding: 75px 20px;
+}
+
+.about-cta span {
+    color: #c084fc;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-cta h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 18px 0;
+}
+
+.about-cta p {
+    color: #ded6e8;
+    max-width: 600px;
+    margin: 0 auto 28px;
+    line-height: 1.8;
+}
+
+.btn-cta {
+    background-color: #a855f7;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+
+.btn-cta:hover {
+    background-color: #9333ea;
+    color: white;
+    text-decoration: none;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 576px) {
+    .about-cta h2 {
+        font-size: 28px;
+    }
+}
+
+
+
+/* WEBS FOOTER */
+.webs-footer {
+    background-color: #211b2b;
+    color: white;
+    padding: 65px 0 20px;
+}
+
+.footer-brand {
+    color: white;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.footer-brand span {
+    color: #a855f7;
+}
+
+.footer-brand:hover {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-description {
+    color: #c5bdce;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 18px;
+    max-width: 300px;
+}
+
+.footer-heading {
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a,
+.footer-contact-text {
+    color: #c5bdce;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color .3s ease;
+}
+
+.footer-links a:hover {
+    color: #c084fc;
+}
+
+.footer-email {
+    color: #c084fc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-email:hover {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #39264e;
+    color: white;
+    margin-right: 8px;
+    transition: all .3s ease;
+}
+
+.footer-socials a:hover {
+    background-color: #a855f7;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-bottom {
+    border-top: 1px solid #493b57;
+    margin-top: 35px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    color: #a99fb3;
+    font-size: 13px;
+}
+
+@media (max-width: 576px) {
+    .footer-bottom {
+        gap: 10px;
+    }
+}
+
+
+
+
+/* SIGN UP SECTION */
+.signup-section {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f8f5fc, #eee5f8);
+    padding: 120px 0 70px;
+    display: flex;
+    align-items: center;
+}
+
+/* SIGN UP CARD */
+.signup-card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(33, 27, 43, .10);
+}
+
+/* SIGN UP HEADING */
+.signup-heading span {
+    color: #a855f7;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.signup-heading h2 {
+    color: #292333;
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.signup-heading p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* FORM */
+.signup-card label {
+    color: #393142;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.signup-card .form-control {
+    height: 46px;
+    border: 1px solid #e5ddec;
+    border-radius: 7px;
+    font-size: 14px;
+    padding: 10px 13px;
+}
+
+.signup-card .form-control:focus {
+    border-color: #a855f7;
+    box-shadow: 0 0 0 3px rgba(168, 85, 247, .12);
+}
+
+.signup-card .form-control::placeholder {
+    color: #aaa1b3;
+    font-size: 13px;
+}
+
+/* CHECKBOX */
+.signup-card .form-check-label {
+    color: #777;
+    font-weight: 400;
+    font-size: 13px;
+}
+
+/* SIGN UP BUTTON */
+.btn-signup {
+    background-color: #a855f7;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 12px;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+
+.btn-signup:hover {
+    background-color: #7e22ce;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* SIGN IN LINK */
+.signup-note {
+    color: #777;
+    font-size: 14px;
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+.signup-note a {
+    color: #a855f7;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.signup-note a:hover {
+    color: #7e22ce;
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+    .signup-section {
+        padding: 100px 15px 50px;
+    }
+
+    .signup-card {
+        padding: 28px 20px;
+    }
+
+    .signup-heading h2 {
+        font-size: 25px;
+    }
+}

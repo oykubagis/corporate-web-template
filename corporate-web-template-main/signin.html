@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sİgn Up</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css">
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
+    <a class="navbar-brand font-weight-bold" href="index.html">
+        WEBS<span class="navbar-logo-dot">.</span>
+    </a>
+
+    <button class="navbar-toggler"
+            type="button"
+            data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item ">
+                <a class="nav-link" href="hakkında.html">About Us</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="index.html#contact">Contact</a>
+            </li>
+
+            <li class="nav-item active">
+                <a class="nav-link" href="signin.html">Sign Up</a>
+            </li>
+
+        </ul>
+    </div>
+</nav>
+
+<!-- SIGN UP SECTION -->
+<section class="signup-section">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+
+                <div class="signup-card">
+
+                    <div class="signup-heading text-center">
+                        <span>JOIN WEBS</span>
+                        <h2>Create Your Account</h2>
+                        <p>Start your digital journey with us.</p>
+                    </div>
+
+                    <form>
+
+                        <div class="form-row">
+                            <div class="form-group col-md-6">
+                                <label for="firstName">First Name</label>
+                                <input type="text"
+                                       class="form-control"
+                                       id="firstName"
+                                       placeholder="Enter your first name"
+                                       required>
+                            </div>
+
+                            <div class="form-group col-md-6">
+                                <label for="lastName">Last Name</label>
+                                <input type="text"
+                                       class="form-control"
+                                       id="lastName"
+                                       placeholder="Enter your last name"
+                                       required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email"
+                                   class="form-control"
+                                   id="email"
+                                   placeholder="name@example.com"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password"
+                                   class="form-control"
+                                   id="password"
+                                   placeholder="Create a password"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input type="password"
+                                   class="form-control"
+                                   id="confirmPassword"
+                                   placeholder="Confirm your password"
+                                   required>
+                        </div>
+
+                        <div class="form-check mb-4">
+                            <input class="form-check-input"
+                                   type="checkbox"
+                                   id="terms"
+                                   required>
+
+                            <label class="form-check-label" for="terms">
+                                I agree to the terms and conditions.
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-signup btn-block">
+                            Create Account
+                        </button>
+
+                    </form>
+
+                    <p class="signup-note text-center">
+                        Already have an account?
+                        <a href="signin.html">Sign In</a>
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+     <footer class="webs-footer">
+    <div class="container">
+        <div class="row">
+
+            <!-- BRAND -->
+            <div class="col-md-4 mb-4">
+                <a href="index.html" class="footer-brand">
+                    WEBS<span>.</span>
+                </a>
+
+                <p class="footer-description">
+                    We turn ideas into digital experiences.
+                    Combining creativity, design and technology
+                    to build meaningful digital solutions.
+                </p>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="col-md-4 mb-4">
+                <h5 class="footer-heading">Explore</h5>
+
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="col-md-4 mb-4">
+                <h5 class="footer-heading">Get In Touch</h5>
+
+                <p class="footer-contact-text">
+                    Have an idea? Let's make it happen.
+                </p>
+
+                <a href="mailto:bilgi@webs.com" class="footer-email">
+                    <i class="fas fa-envelope mr-2"></i>
+                    bilgi@webs.com
+                </a>
+
+                <div class="footer-socials mt-4">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p class="mb-0">
+                &copy; 2026 WEBS. All rights reserved.
+            </p>
+            <span>Designed with creativity.</span>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>    
+</body>
+</html>
